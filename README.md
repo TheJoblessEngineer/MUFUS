@@ -24,6 +24,15 @@ Both modes:
 - show a destructive-action confirmation dialog naming the exact device and image before writing anything
 - surface a toast + native desktop notification when a job finishes or fails
 
+## Interface
+
+- Three-step flow: source image, target drive, write mode, then one **Flash** button that stays disabled until everything is valid
+- Drag and drop an `.iso`/`.img` anywhere on the window
+- USB drives are detected automatically as you plug them in (no manual refresh needed)
+- The write mode is picked for you: images with an MBR boot signature (hybrid ISOs, raw `.img`) default to DD, others (e.g. Windows installers) to ISO mode; you can always override it
+- Dedicated progress screen with throughput, processed size and time remaining
+- Light and dark themes, toggled from the header bar; the choice is remembered in `~/.config/mufus/settings.json`
+
 ## Requirements
 
 Tested on Manjaro/Arch. You need:
