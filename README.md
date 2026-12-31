@@ -46,7 +46,7 @@ If your `python3` is shadowed by pyenv/asdf/a venv without PyGObject, run it wit
 ## Usage
 
 ```
-git clone https://github.com/<CHANNEL_ACCOUNT>/MUFUS.git
+git clone https://github.com/TheJoblessEngineer/MUFUS.git
 cd MUFUS
 ./run.sh
 ```
